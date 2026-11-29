@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/13.4/phpunit.xsd" bootstrap="../vendor/autoload.php" backupGlobals="false" colors="true" processIsolation="false" stopOnFailure="false" cacheDirectory=".phpunit.cache" backupStaticProperties="false">
+  <testsuites>
+    <testsuite name="Basic">
+      <file>../tests/testcases/BasicTest.php</file>
+    </testsuite>
+    <testsuite name="Cii2Ubl">
+      <file>../tests/testcases/CiiToUblSimpleTest.php</file>
+      <file>../tests/testcases/CiiToUblSimplePayeeTest.php</file>
+      <file>../tests/testcases/CiiToUblDiscountTest.php</file>
+      <file>../tests/testcases/CiiToUblExtendedTest.php</file>
+      <file>../tests/testcases/CiiToUblExtendedFwTest.php</file>
+      <file>../tests/testcases/CiiToUblTechnical1Test.php</file>
+      <file>../tests/testcases/CiiToUblTechnical2Test.php</file>
+      <file>../tests/testcases/CiiToUblTechnical3Test.php</file>
+      <file>../tests/testcases/CiiToUblTechnical4Test.php</file>
+      <file>../tests/testcases/CiiToUblTechnical5Test.php</file>
+      <file>../tests/testcases/CiiToUblWithoutTaxTest.php</file>
+      <file>../tests/testcases/UblToCiiSimpleTest.php</file>
+      <file>../tests/testcases/UblToCiiSimple2Test.php</file>
+      <file>../tests/testcases/UblToCiiSimple3Test.php</file>
+      <file>../tests/testcases/UblToCiiNoteTest.php</file>
+      <file>../tests/testcases/UblToCiiPriceDiscountTest.php</file>
+      <file>../tests/testcases/UblToCiiXRechnungExtensionTest.php</file>
+    </testsuite>
+  </testsuites>
+  <coverage>
+    <report>
+      <xml outputDirectory="coverage"/>
+      <html outputDirectory="coverage-html"/>
+      <clover outputFile="logs/clover.xml"/>
+      <crap4j outputFile="logs/crap4j.xml" threshold="50"/>
+    </report>
+  </coverage>
+  <logging>
+    <junit outputFile="logs/junit.xml"/>
+    <testdoxHtml outputFile="logs/testdox.html"/>
+  </logging>
+  <source>
+    <include>
+      <directory suffix=".php">../src</directory>
+    </include>
+  </source>
+</phpunit>

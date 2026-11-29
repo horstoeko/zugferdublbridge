@@ -1,3 +1,7 @@
+## v1.0.22
+
+:exclamation: _There are 5 internal commit(s)_
+
 ## v1.0.21
 
 ``Previous version v1.0.20``

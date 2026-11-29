@@ -84,6 +84,30 @@
             "Composer\\Config::disableProcessTimeout",
             "./vendor/bin/phpunit --configuration ./build/phpunit.xml --testsuite Cii2Ubl --no-coverage"
         ],
+        "testsreal:modern": [
+            "Composer\\Config::disableProcessTimeout",
+            "./vendor/bin/phpunit --configuration ./build/phpunit-modern.xml"
+        ],
+        "testsreal:modern:quick": [
+            "Composer\\Config::disableProcessTimeout",
+            "./vendor/bin/phpunit --configuration ./build/phpunit-modern.xml --no-coverage"
+        ],
+        "testsreal:modern:basic": [
+            "Composer\\Config::disableProcessTimeout",
+            "./vendor/bin/phpunit --configuration ./build/phpunit-modern.xml --testsuite Basic"
+        ],
+        "testsreal:modern:basic:quick": [
+            "Composer\\Config::disableProcessTimeout",
+            "./vendor/bin/phpunit --configuration ./build/phpunit-modern.xml --testsuite Basic --no-coverage"
+        ],
+        "testsreal:modern:cii2ubl": [
+            "Composer\\Config::disableProcessTimeout",
+            "./vendor/bin/phpunit --configuration ./build/phpunit-modern.xml --testsuite Cii2Ubl"
+        ],
+        "testsreal:modern:cii2ubl:quick": [
+            "Composer\\Config::disableProcessTimeout",
+            "./vendor/bin/phpunit --configuration ./build/phpunit-modern.xml --testsuite Cii2Ubl --no-coverage"
+        ],
         "phpstan:run": [
             "Composer\\Config::disableProcessTimeout",
             "./vendor/bin/phpstan analyze -c ./build/phpstan.neon --autoload-file=vendor/autoload.php --no-interaction --memory-limit 4G"

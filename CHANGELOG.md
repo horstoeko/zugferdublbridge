@@ -1,3 +1,13 @@
+## v1.0.23
+
+``Previous version v1.0.22``
+
+| Type | Hash    | Date    | Author  | Subject  | Issue(s)
+| :--- | :------ | :------ | :------ | :------- | :-----------: 
+| :bug:  | [6096589](https://github.com/horstoeko/zugferdublbridge/commit/6096589) | 2026-12-24 13:34:46 CET | HorstOeko | [FIX] Preserve payment due date and mandate reference when converting UBL credit notes to CII | 
+
+:exclamation: _There are 5 internal commit(s)_
+
 ## v1.0.22
 
 :exclamation: _There are 5 internal commit(s)_

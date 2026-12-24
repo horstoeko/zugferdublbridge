@@ -1300,7 +1300,7 @@ class XmlConverterUblToCii extends XmlConverterBase
         );
 
         $this->source->whenExists(
-            './cbc:DueDate',
+            './cbc:DueDate | ./cac:PaymentMeans/cbc:PaymentDueDate',
             $docRootElement,
             function ($invoiceDueDateNode) use ($docRootElement): void {
                 $this->destination->startElement('ram:SpecifiedTradePaymentTerms');
@@ -1308,17 +1308,17 @@ class XmlConverterUblToCii extends XmlConverterBase
                 $this->destination->startElement('ram:DueDateDateTime');
                 $this->destination->elementWithAttribute('udt:DateTimeString', $this->convertDateTime($invoiceDueDateNode->nodeValue), 'format', '102');
                 $this->destination->endElement();
-                $this->destination->element('ram:DirectDebitMandateID', $this->source->queryValue('./cac:PaymentMeans/cac:PaymentMandate/cbc:ID'));
+                $this->destination->element('ram:DirectDebitMandateID', $this->source->queryValue('./cac:PaymentMeans/cac:PaymentMandate/cbc:ID', $docRootElement));
                 $this->destination->endElement();
             },
             function () use ($docRootElement): void {
                 $this->source->whenExists(
                     './cac:PaymentTerms/cbc:Note',
                     $docRootElement,
-                    function ($paymentTermaNoteNode): void {
+                    function ($paymentTermsNoteNode) use ($docRootElement): void {
                         $this->destination->startElement('ram:SpecifiedTradePaymentTerms');
-                        $this->destination->element('ram:Description', $paymentTermaNoteNode->nodeValue);
-                        $this->destination->element('ram:DirectDebitMandateID', $this->source->queryValue('./cac:PaymentMeans/cac:PaymentMandate/cbc:ID'));
+                        $this->destination->element('ram:Description', $paymentTermsNoteNode->nodeValue);
+                        $this->destination->element('ram:DirectDebitMandateID', $this->source->queryValue('./cac:PaymentMeans/cac:PaymentMandate/cbc:ID', $docRootElement));
                         $this->destination->endElement();
                     }
                 );

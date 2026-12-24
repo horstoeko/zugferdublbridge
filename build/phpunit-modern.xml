@@ -19,6 +19,7 @@
       <file>../tests/testcases/UblToCiiSimpleTest.php</file>
       <file>../tests/testcases/UblToCiiSimple2Test.php</file>
       <file>../tests/testcases/UblToCiiSimple3Test.php</file>
+      <file>../tests/testcases/UblToCiiPaymentTermsTest.php</file>
       <file>../tests/testcases/UblToCiiNoteTest.php</file>
       <file>../tests/testcases/UblToCiiPriceDiscountTest.php</file>
       <file>../tests/testcases/UblToCiiXRechnungExtensionTest.php</file>
